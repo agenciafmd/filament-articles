@@ -48,19 +48,9 @@ php artisan db:seed --class="Agenciafmd\Articles\Database\Seeders\ArticleSeeder"
 
 ## Ativando no painel
 
-O pacote inclui o plugin `ArticlesPlugin`, que registra o `ArticleResource`. Adicione-o na config do Admix `config/filament-admix.php`:
+O pacote inclui o plugin `ArticlesPlugin`, que registra o `ArticleResource`. Ele é registrado no painel automaticamente ao instalar o pacote, pelo `extra.laravel.filament-admix-plugins` do `composer.json`, então não é preciso adicioná-lo em `config/filament-admix.php`.
 
-```php
-use Agenciafmd\Articles\ArticlesPlugin;
-
-return [
-    'plugins' => [
-        ArticlesPlugin::class,
-    ],
-];
-```
-
-Após isso, o menu **Artigos** aparecerá no painel, com as páginas de Listar, Criar e Editar.
+Com o pacote instalado, o menu **Artigos** aparecerá no painel, com as páginas de Listar, Criar e Editar.
 
 ## Configuração
 
