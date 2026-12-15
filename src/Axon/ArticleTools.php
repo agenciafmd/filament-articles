@@ -36,7 +36,7 @@ final class ArticleTools extends ResourceTools
             'summary' => ['type' => 'string', 'title' => __('Summary')],
             'content' => ['type' => 'string', 'title' => __('Content'), 'description' => 'HTML (p, h2, h3, ul, ol, a, strong, em).'],
             'video' => $this->visible('video') ? ['type' => 'string', 'title' => __('Video'), 'description' => 'URL do YouTube.'] : null,
-            'is_active' => ['type' => 'boolean', 'title' => __('Active')],
+            'is_active' => ['type' => 'boolean', 'title' => __('Is active')],
             'star' => ['type' => 'boolean', 'title' => __('Star')],
             'published_at' => ['type' => 'string', 'title' => __('Published at'), 'description' => 'Data e hora (AAAA-MM-DD HH:MM).'],
             'tags' => ['type' => 'array', 'title' => __('Tags'), 'items' => ['type' => 'string']],
