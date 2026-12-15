@@ -28,7 +28,13 @@
             ],
             "filament-admix-plugins": [
                 "Agenciafmd\\Articles\\ArticlesPlugin"
+            ],
+            "axon-tools": [
+                "Agenciafmd\\Articles\\Axon\\ArticleTools"
             ]
         }
+    },
+    "suggest": {
+        "agenciafmd/filament-axon": "Publica o CRUD de artigos no agente do admix."
     }
 }
