@@ -7,6 +7,7 @@ namespace Agenciafmd\Articles\Database\Seeders;
 use Agenciafmd\Articles\Database\Factories\ArticleFactory;
 use Agenciafmd\Articles\Models\Article;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 
 final class ArticleSeeder extends Seeder
 {
@@ -15,8 +16,8 @@ final class ArticleSeeder extends Seeder
         Article::query()
             ->truncate();
 
-        ArticleFactory::new()
+        DB::transaction(static fn () => ArticleFactory::new()
             ->count(50)
-            ->create();
+            ->create());
     }
 }
