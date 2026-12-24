@@ -31,6 +31,9 @@
             ],
             "axon-tools": [
                 "Agenciafmd\\Articles\\Axon\\ArticleTools"
+            ],
+            "axon-skills": [
+                "Agenciafmd\\Articles\\Axon\\WriteArticleSkill"
             ]
         }
     },
